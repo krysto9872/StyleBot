@@ -6,7 +6,7 @@
 **Cierre interno para evidencias:** martes 1 de diciembre de 2026, 19:00  
 **Entrega oficial:** miércoles 2 de diciembre de 2026, antes de las 19:00
 
-> Esta es la versión de trabajo de la coevaluación final. Las calificaciones de las entregas 1 y 2 ya fueron registradas. Las entregas 3 y 4 se cerrarán únicamente con la evidencia disponible en GitHub al terminar el plazo interno. No se penalizarán actividades cuyo plazo todavía no haya vencido.
+> Esta es la versión de trabajo de la coevaluación final. El líder proporcionó las calificaciones de las entregas 1, 2 y 3 en su tabla de evaluación. La Entrega 4 y el promedio final siguen pendientes hasta el cierre interno. No se penalizarán actividades cuyo plazo todavía no haya vencido.
 
 ## Criterios de evaluación
 
@@ -20,27 +20,27 @@ Cada integrante se evalúa sobre 10 puntos:
 | Colaboración y comunicación | 1 punto | Avisos de bloqueo, apoyo e integración con el equipo. |
 | Documentación y evidencias | 1 punto | Fuentes, explicaciones, capturas, enlaces y commits. |
 
-## Registro histórico confirmado
+## Registro de calificaciones de las tres primeras entregas
 
-| Integrante | Rol | Entrega 1 | Entrega 2 | Promedio provisional | Observación confirmada |
-| --- | --- | ---: | ---: | ---: | --- |
-| Krysto Alberto Adan Jauregui Zúñiga | Líder y responsable de datos | 10.0 | 10.0 | **10.00** | Cumplió la preparación común, coordinación, integración y revisión dentro de los plazos. |
-| Ángel Uriel Martínez Godinez | Aprendizaje automático clásico | 8.5 | 5.0 | **6.75** | En la Entrega 1 tuvo retraso. En la Entrega 2 su trabajo quedó incompleto y requirió apoyo para terminarse. |
-| Juan José Aranda Flores | Redes neuronales convolucionales | 10.0 | 10.0 | **10.00** | Entregó características y CNN con resultados, fuentes y correcciones; además apoyó en integraciones. |
-| Luis Ángel Mendoza Gaytán | Simulación y aprendizaje por refuerzo | 8.5 | 8.0 | **8.25** | Sus dos primeras entregas presentaron retrasos, pero posteriormente incorporó los agentes, tablas Q y resultados de simulación. |
-| Jacqueline Soto | Integración, documentación y demostración | 9.5 | 10.0 | **9.75** | En la Entrega 1 el notebook integrado quedó incompleto durante una hora; en la Entrega 2 cumplió documentación e integración. |
+| Integrante | Rol | Entrega 1 | Entrega 2 | Entrega 3 | Promedio de 3 entregas | Observación |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| Krysto Alberto Adan Jauregui Zúñiga | Líder y responsable de datos | 10.0 | 10.0 | 10.0 | **10.00** | Calificaciones indicadas por el líder; coordinación e integración. |
+| Ángel Uriel Martínez Godinez | Aprendizaje automático clásico | 8.5 | 5.0 | 9.0 | **7.50** | Calificaciones indicadas por el líder; la Entrega 2 quedó incompleta y requirió apoyo. |
+| Juan José Aranda Flores | Redes neuronales convolucionales | 10.0 | 10.0 | 10.0 | **10.00** | Calificaciones indicadas por el líder; CNN e integración. |
+| Luis Ángel Mendoza Gaytán | Simulación y aprendizaje por refuerzo | 8.5 | 8.0 | 9.0 | **8.50** | Calificaciones indicadas por el líder; agentes y simulación. |
+| Jacqueline Soto | Integración, documentación y demostración | 9.5 | 10.0 | 10.0 | **9.83** | Calificaciones indicadas por el líder; documentación e integración. |
 
 ## Evaluación de la Entrega 3
 
-La calificación se cerrará con los archivos y commits de la Entrega 3. La evidencia principal es:
+Las siguientes calificaciones fueron comunicadas por Krysto en su tabla de evaluación. Este registro no sustituye las evidencias de trabajo que se anexarán al cierre.
 
 | Integrante | Evidencia esperada | Estado para cierre | Calificación |
 | --- | --- | --- | ---: |
-| Krysto | Protocolo común, entorno, integración y revisión del notebook E3. | Revisar evidencia final | Pendiente |
-| Ángel Uriel | Métricas, comparación de agentes, tabla, gráfica, explicación y fuentes. | Revisar evidencia final | Pendiente |
-| Juan José | Integración de la CNN congelada con el flujo del almacén y correcciones. | Revisar evidencia final | Pendiente |
-| Luis Ángel | Q-Learning, Dyna-Q, tablas Q, evaluación y simulación reproducible. | Evidencia localizada; falta cierre de calificación | Pendiente |
-| Jacqueline | Informe actualizado, README, demostración y evidencias del equipo. | Revisar evidencia final | Pendiente |
+| Krysto | Protocolo común, entorno, integración y revisión del notebook E3. | Calificación comunicada por el líder | 10.0 |
+| Ángel Uriel | Métricas, comparación de agentes, tabla, gráfica, explicación y fuentes. | Calificación comunicada por el líder | 9.0 |
+| Juan José | Integración de la CNN congelada con el flujo del almacén y correcciones. | Calificación comunicada por el líder | 10.0 |
+| Luis Ángel | Q-Learning, Dyna-Q, tablas Q, evaluación y simulación reproducible. | Calificación comunicada por el líder | 9.0 |
+| Jacqueline | Informe actualizado, README, demostración y evidencias del equipo. | Calificación comunicada por el líder | 10.0 |
 
 ## Evaluación de la Entrega 4
 
@@ -54,17 +54,17 @@ No se asignarán calificaciones ni penalizaciones antes de que venza cada plazo.
 | Luis Ángel | Función de simulación final, pruebas de agentes y diapositiva. | — | — | — | — | — | Pendiente |
 | Jacqueline | Informe, PDF, presentación, demostración, coevaluación e interfaz opcional. | — | — | — | — | — | Pendiente |
 
-## Tabla final para entregar
+## Tabla de las cuatro entregas
 
-Esta tabla se completará el martes 1 de diciembre después de revisar los commits y entregables de todos.
+La calificación final se calculará el martes 1 de diciembre después de revisar los commits y entregables de la Entrega 4. Se sumarán las cuatro calificaciones y se dividirán entre cuatro. La columna «Calificación final» de la tabla enviada por el líder aún dividía entre cuatro con la Entrega 4 vacía; por eso esos valores no se registran como finales.
 
 | Integrante | Entrega 1 | Entrega 2 | Entrega 3 | Entrega 4 | Promedio final | Comentario final |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Krysto Alberto Adan Jauregui Zúñiga | 10.0 | 10.0 | Pendiente | Pendiente | Pendiente | Se completará al cierre. |
-| Ángel Uriel Martínez Godinez | 8.5 | 5.0 | Pendiente | Pendiente | Pendiente | Se completará al cierre. |
-| Juan José Aranda Flores | 10.0 | 10.0 | Pendiente | Pendiente | Pendiente | Se completará al cierre. |
-| Luis Ángel Mendoza Gaytán | 8.5 | 8.0 | Pendiente | Pendiente | Pendiente | Se completará al cierre. |
-| Jacqueline Soto | 9.5 | 10.0 | Pendiente | Pendiente | Pendiente | Se completará al cierre. |
+| Krysto Alberto Adan Jauregui Zúñiga | 10.0 | 10.0 | 10.0 | Pendiente | Pendiente | Se completará al cierre. |
+| Ángel Uriel Martínez Godinez | 8.5 | 5.0 | 9.0 | Pendiente | Pendiente | Se completará al cierre. |
+| Juan José Aranda Flores | 10.0 | 10.0 | 10.0 | Pendiente | Pendiente | Se completará al cierre. |
+| Luis Ángel Mendoza Gaytán | 8.5 | 8.0 | 9.0 | Pendiente | Pendiente | Se completará al cierre. |
+| Jacqueline Soto | 9.5 | 10.0 | 10.0 | Pendiente | Pendiente | Se completará al cierre. |
 
 ## Reglas para aplicar penalizaciones
 
