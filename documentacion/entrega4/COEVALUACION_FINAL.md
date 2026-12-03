@@ -6,7 +6,7 @@
 **Cierre interno para evidencias:** martes 1 de diciembre de 2026, 19:00  
 **Entrega oficial:** miércoles 2 de diciembre de 2026, antes de las 19:00
 
-> Esta es la versión de trabajo de la coevaluación final. El líder proporcionó las calificaciones de las entregas 1, 2 y 3 en su tabla de evaluación. La Entrega 4 y el promedio final siguen pendientes hasta el cierre interno. No se penalizarán actividades cuyo plazo todavía no haya vencido.
+> Las calificaciones de las entregas 1, 2 y 3 fueron proporcionadas por el líder. La evaluación de la Entrega 4 es una propuesta basada en archivos y fechas de commits visibles al 3 de diciembre de 2026; el líder debe ratificar cualquier dato de colaboración o prórroga que no conste en GitHub. Los archivos producidos como apoyo por Krysto no se atribuyen a otro integrante.
 
 ## Criterios de evaluación
 
@@ -44,27 +44,29 @@ Las siguientes calificaciones fueron comunicadas por Krysto en su tabla de evalu
 
 ## Evaluación de la Entrega 4
 
-No se asignarán calificaciones ni penalizaciones antes de que venza cada plazo. El cierre se realizará con esta tabla:
+Evaluación propuesta con base en los entregables verificables y el calendario del equipo. La aplicación inicial, la presentación final, el PDF y las capturas preparados posteriormente por Krysto se registran como apoyo suyo, sin transferir su autoría.
 
 | Integrante | Entregable principal | Cumplimiento /4 | Calidad /2 | Puntualidad /2 | Colaboración /1 | Evidencias /1 | Calificación /10 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Krysto | Estructura final, E4_StyleBot.ipynb, integración, README y revisión final. | — | — | — | — | — | Pendiente |
-| Ángel Uriel | Comparación global, tabla, gráfica, análisis y diapositiva. | — | — | — | — | — | Pendiente |
-| Juan José | Función reutilizable de inferencia CNN, pruebas y diapositiva. | — | — | — | — | — | Pendiente |
-| Luis Ángel | Función de simulación final, pruebas de agentes y diapositiva. | — | — | — | — | — | Pendiente |
-| Jacqueline | Informe, PDF, presentación, demostración, coevaluación e interfaz opcional. | — | — | — | — | — | Pendiente |
+| Krysto | Estructura, notebook E4, app inicial, integración y revisión. | 4 | 2 | 1 | 1 | 1 | **9.0** |
+| Ángel Uriel | Comparación global, tabla, gráfica y análisis; sin diapositiva propia. | 3.5 | 2 | 2 | 0.5 | 0.5 | **8.5** |
+| Juan José | Inferencia CNN, adaptador, pruebas y apoyo técnico; sin diapositiva propia. | 3.5 | 2 | 2 | 1 | 1 | **9.5** |
+| Luis Ángel | Simulación final y pruebas de agentes; sin diapositiva propia. | 3.5 | 2 | 2 | 1 | 0.5 | **9.0** |
+| Jacqueline | Informe Word actualizado; PDF, presentación y demostración no publicados por ella al cierre. | 2.5 | 2 | 0 | 1 | 0.5 | **6.0** |
+
+La puntualidad se refiere al plazo interno de cada actividad. La ayuda de Krysto para completar PDF, presentación y evidencias se registra a su nombre. La comunicación de una emergencia de Jacqueline se considera en colaboración; no se presume abandono. Las diapositivas individuales faltantes reducen cumplimiento o evidencias, sin descontar dos veces por el mismo hecho.
 
 ## Tabla de las cuatro entregas
 
-La calificación final se calculará el martes 1 de diciembre después de revisar los commits y entregables de la Entrega 4. Se sumarán las cuatro calificaciones y se dividirán entre cuatro. La columna «Calificación final» de la tabla enviada por el líder aún dividía entre cuatro con la Entrega 4 vacía; por eso esos valores no se registran como finales.
+Promedio simple: (Entrega 1 + Entrega 2 + Entrega 3 + Entrega 4) / 4. Los valores de la Entrega 4 son los propuestos en la tabla anterior y quedan sujetos a ratificación del líder.
 
-| Integrante | Entrega 1 | Entrega 2 | Entrega 3 | Entrega 4 | Promedio final | Comentario final |
+| Integrante | Entrega 1 | Entrega 2 | Entrega 3 | Entrega 4 | Promedio final propuesto | Comentario |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Krysto Alberto Adan Jauregui Zúñiga | 10.0 | 10.0 | 10.0 | Pendiente | Pendiente | Se completará al cierre. |
-| Ángel Uriel Martínez Godinez | 8.5 | 5.0 | 9.0 | Pendiente | Pendiente | Se completará al cierre. |
-| Juan José Aranda Flores | 10.0 | 10.0 | 10.0 | Pendiente | Pendiente | Se completará al cierre. |
-| Luis Ángel Mendoza Gaytán | 8.5 | 8.0 | 9.0 | Pendiente | Pendiente | Se completará al cierre. |
-| Jacqueline Soto | 9.5 | 10.0 | 10.0 | Pendiente | Pendiente | Se completará al cierre. |
+| Krysto Alberto Adan Jauregui Zúñiga | 10.0 | 10.0 | 10.0 | 9.0 | **9.75** | Integración y apoyo para cerrar entregables; revisión final posterior al plazo interno. |
+| Ángel Uriel Martínez Godinez | 8.5 | 5.0 | 9.0 | 8.5 | **7.75** | Comparación corregida y publicada; faltó diapositiva individual. |
+| Juan José Aranda Flores | 10.0 | 10.0 | 10.0 | 9.5 | **9.88** | Módulo CNN y pruebas publicados; también apoyó la integración. |
+| Luis Ángel Mendoza Gaytán | 8.5 | 8.0 | 9.0 | 9.0 | **8.63** | Simulación y pruebas publicadas; faltó diapositiva individual. |
+| Jacqueline Soto | 9.5 | 10.0 | 10.0 | 6.0 | **8.88** | Word actualizado; otros productos se completaron con apoyo del líder. |
 
 ## Reglas para aplicar penalizaciones
 
@@ -78,16 +80,14 @@ La calificación final se calculará el martes 1 de diciembre después de revisa
 
 ## Evidencias que se anexarán
 
-- Enlaces de los commits principales por integrante.
-- Capturas o mensajes de confirmación de las pruebas.
-- Cronograma de trabajo y aprendizajes del equipo.
-- Notebook final ejecutado.
-- Informe técnico y presentación final.
-- Demostración de 50 prendas.
+- Enlaces de commits y cronograma en el apartado 8 del informe.
+- Capturas de la aplicación en `demo/entrega4/`.
+- Notebook final y demostración de 50 prendas en `notebooks/entrega4/E4_StyleBot.ipynb`.
+- Informe técnico en `documentacion/ProyectoFinal_StyleBot.docx` y PDF; presentación en `presentacion/`.
 
 ## Validación
 
 **Elaboró:** Krysto Alberto Adan Jauregui Zúñiga  
 **Revisó documentación:** Jacqueline Soto  
-**Fecha de cierre:** ____________________  
+**Fecha de revisión:** 3 de diciembre de 2026  
 **Firma o confirmación del equipo:** ____________________
